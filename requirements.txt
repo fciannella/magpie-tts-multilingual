@@ -1,0 +1,35 @@
+# Core Dependencies
+gradio>=4.0.0
+numpy
+soundfile
+scipy
+pydub
+
+# Database
+pymongo
+
+# LangChain - Modern imports (use langchain-core, not langchain)
+langchain-core  # For ChatPromptTemplate and prompts
+langchain-openai  # For OpenAI LLM integration
+# openai  # OpenAI API client
+
+# FastAPI & Web Server
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic  # For FastAPI data models
+
+# HTTP Clients  
+httpx
+aiohttp
+requests
+
+# Audio Processing
+pyloudnorm
+librosa
+
+# Optional/Not Currently Used
+# langgraph-sdk  # NOT NEEDED - lg_client is defined but never used
+# tritonclient  # NOT NEEDED - imported but not actually used in code
+# langchain  # OLD PACKAGE - use langchain-core instead
+# langchain-community  # Not needed for current functionality
