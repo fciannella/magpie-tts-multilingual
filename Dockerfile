@@ -29,7 +29,7 @@ RUN mkdir -p /app/audio_files /app/logs
 RUN chmod +x /app/start_interfaces.sh /app/stop_interfaces.sh
 
 # Expose ports for Gradio and FastAPI
-EXPOSE 7861 8020
+EXPOSE 7860 8020
 
 # Use environment variables from .env file
 # ENV $(cat .env | xargs)

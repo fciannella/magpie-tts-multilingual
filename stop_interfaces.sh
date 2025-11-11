@@ -42,7 +42,7 @@ stop_service() {
 }
 
 # Stop all services
-stop_service "gradio" 7861
+stop_service "gradio" 7860
 stop_service "a2flow" 7862
 stop_service "easy_ar_tts" 7864
 stop_service "fastapi" 8000

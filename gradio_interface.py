@@ -1698,7 +1698,7 @@ with gr.Blocks(theme=nv_theme, css="""
                 1. **Enable Microphone in Chrome**:
                    - Chrome blocks audio on HTTP by default
                    - To enable it, paste this in Chrome: `chrome://flags/#unsafely-treat-insecure-origin-as-secure`
-                   - Add this URL: `http://gemini.nvidia.com:7861`
+                   - Add this URL: `http://gemini.nvidia.com:7860`
                    - Set it to "Enabled"
                    - Click "Save" at the bottom of the page
                    - Refresh the page - microphone will now work!
@@ -2592,7 +2592,7 @@ with gr.Blocks(theme=nv_theme, css="""
 if __name__ == "__main__":
     # Parse command line arguments
     parser = argparse.ArgumentParser(description="NVIDIA TTS Interface")
-    parser.add_argument("--port", type=int, default=7861, help="Port to run the interface on")
+    parser.add_argument("--port", type=int, default=7860, help="Port to run the interface on")
     parser.add_argument("--share", action="store_true", help="Create a shareable link")
     args = parser.parse_args()
     
